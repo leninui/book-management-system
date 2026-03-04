@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生成PWA图标</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .option {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #555;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .code {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>生成PWA图标</h1>
+    
+    <div class="option">
+        <h2>方法一：使用在线工具</h2>
+        <p>您可以使用以下在线工具生成PWA所需的图标：</p>
+        <ul>
+            <li><a href="https://realfavicongenerator.net/" target="_blank">RealFaviconGenerator</a> - 生成完整的图标套件</li>
+            <li><a href="https://www.favicon-generator.org/" target="_blank">Favicon Generator</a> - 简单的图标生成器</li>
+            <li><a href="https://favicon.io/" target="_blank">Favicon.io</a> - 多种图标生成选项</li>
+        </ul>
+        <p>生成后，将图标文件保存到 <code>icons</code> 目录中，并确保文件名与 <code>manifest.json</code> 中的配置一致。</p>
+    </div>
+    
+    <div class="option">
+        <h2>方法二：手动创建</h2>
+        <p>您可以创建两个PNG格式的图标文件：</p>
+        <ul>
+            <li><code>icon-192x192.png</code> - 192x192像素</li>
+            <li><code>icon-512x512.png</code> - 512x512像素</li>
+        </ul>
+        <p>将这些文件保存到 <code>icons</code> 目录中。</p>
+    </div>
+    
+    <div class="option">
+        <h2>注意事项</h2>
+        <ul>
+            <li>图标应该简洁明了，能够代表图书管理系统</li>
+            <li>建议使用透明背景，以便在不同设备上显示良好</li>
+            <li>确保图标在小尺寸下仍然清晰可辨</li>
+        </ul>
+    </div>
+</body>
+</html>

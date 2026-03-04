@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3498db">
+    <meta name="description" content="图书管理系统">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icons/icon-192x192.png" type="image/png">
+    <title>图书管理系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>图书管理系统</h1>
+        
+        <div class="add-book">
+            <h2>添加图书</h2>
+            <form id="book-form">
+                <input type="text" id="title" placeholder="书名" required>
+                <input type="text" id="author" placeholder="作者" required>
+                <input type="number" id="year" placeholder="出版年份" required>
+                <button type="submit">添加</button>
+            </form>
+        </div>
+        
+        <div class="import-books">
+            <h2>批量导入</h2>
+            <p>支持CSV或JSON格式文件</p>
+            <input type="file" id="file-input" accept=".csv,.json">
+            <button onclick="importBooks()">导入</button>
+            <div id="import-status"></div>
+        </div>
+        
+        <div class="book-list">
+            <h2>图书列表</h2>
+            <div id="books-container"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
